@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091130">
+  <title>圣诞来信</title>
+  <link rel="icon" href="./assets/star.svg">
+  <link rel="stylesheet" href="./winter/type.css">
+</head>
+<body>
+  <main id="scene" class="waiting" data-phase="forest">
+    <canvas id="world" aria-hidden="true" aria-label="纸鹤飞过雪松林，在湖岸唤醒圣诞树。两只纸鹤在夜空画出一颗心，落在心形涟漪中。"></canvas>
+    <section id="wish" aria-hidden="true">
+      <svg class="mark" viewBox="0 0 220 24" aria-hidden="true">
+        <path d="M1 12Q48 10.9 86 12Q48 13.1 1 12M219 12Q172 10.9 134 12Q172 13.1 219 12M91 9L93 12 91 15 89 12ZM129 9L131 12 129 15 127 12Z"/>
+        <path fill="#ffcf9d" d="M110 22C107 18 98 13 98 7.9C98 1 106 0 110 5.7C114 0 122 1 122 7.9C122 13 113 18 110 22Z"/>
+        <path fill="#ff976e" d="M110 22V5.7L118.5 10Z"/>
+        <path fill="#fff3cf" d="M110 22L101.5 10L110 5.7Z"/>
+      </svg>
+      <h1></h1>
+      <p></p>
+    </section>
+    <section id="post" aria-label="圣诞来信" data-step="sealed">
+      <div class="night" aria-hidden="true"><i class="moon"></i><i class="meteor"></i></div>
+      <canvas id="flakes" aria-hidden="true"></canvas>
+      <svg class="dies" aria-hidden="true" width="0" height="0">
+        <defs>
+          <linearGradient id="foil" x1="0" y1="0" x2=".91" y2=".65">
+            <stop stop-color="#89511a"/><stop offset=".2" stop-color="#e2ae4b"/><stop offset=".5" stop-color="#a16c25"/>
+            <stop offset=".68" stop-color="#dfa955"/><stop offset="1" stop-color="#915b25"/>
+          </linearGradient>
+          <path id="branch" d="M0 0V-21M-5-15L0-10L5-15M-3-19L0-16L3-19M-3-5L0-9L3-5"/>
+          <g id="snowprint" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" fill="none">
+            <use href="#branch"/><use href="#branch" transform="rotate(60)"/><use href="#branch" transform="rotate(120)"/>
+            <use href="#branch" transform="rotate(180)"/><use href="#branch" transform="rotate(240)"/><use href="#branch" transform="rotate(300)"/>
+          </g>
+          <path id="glint" d="M0 -9 Q1 -1 6 0 Q1 1 0 9 Q-1 1 -6 0 Q-1 -1 0 -9"/>
+          <g id="arabesque">
+            <g stroke="url(#foil)" stroke-width="1.3" fill="none">
+              <path d="M13 60Q10 13 50 24C76 32 54 63 40 46C35 40 44 32 48 40M27 42Q44 91 97 49C113 34 134 41 133 56Q132 69 120 63Q116 58 122 55M57 23Q95 15 112 43M70 53Q95 14 157 25Q181 31 193 20"/>
+              <path d="M27 29Q66 74 86 33M20 48Q25 86 86 99M36 73Q63 75 87 102M85 74Q115 83 136 65M98 32Q130 11 203 16"/>
+            </g>
+            <g fill="url(#foil)">
+              <path d="M18 23Q41 21 54 33Q24 6 18 23M29 40Q58 67 58 62Q29 59 29 40M37 69Q30 53 22 58Q17 65 37 69M67 65Q87 54 103 62Q86 72 67 65M68 42Q80 20 106 22Q76 18 68 42M113 31Q130 36 155 26Q121 51 113 31M144 70Q156 60 152 46Q138 57 144 70M153 20Q172 34 183 18Q167 24 153 20M94 94Q97 78 116 83Q103 95 94 94"/>
+              <use href="#glint" x="73" y="83"/><use href="#glint" x="165" y="46"/><use href="#glint" transform="translate(227 69) scale(1.42)"/>
+              <use href="#glint" x="271" y="37"/><use href="#glint" x="217" y="108"/>
+              <circle cx="115" cy="102" r="2.6"/><circle cx="170" cy="112" r="2"/><circle cx="248" cy="43" r="2.3"/><circle cx="245" cy="88" r="2.7"/>
+              <circle cx="150" cy="83" r="2.2"/><circle cx="208" cy="32" r="2.8"/><circle cx="133" cy="31" r="2.8"/><circle cx="190" cy="127" r="3"/>
+            </g>
+            <use href="#snowprint" transform="translate(188 79) scale(1.22)"/>
+            <use href="#snowprint" transform="translate(143 107) scale(.55)"/>
+          </g>
+        </defs>
+      </svg>
+      <div class="mast">
+        <div class="calligraphy" role="img" aria-label="Merry Christmas"></div>
+        <div class="rule date"><time datetime="2026-12-25">2026 <i>·</i> 12 <i>·</i> 25</time></div>
+      </div>
+      <div id="packet" aria-hidden="true">
+        <div class="lining"></div>
+        <div class="fold">
+          <div class="lid">
+            <svg aria-hidden="true" viewBox="0 0 800 305" preserveAspectRatio="none">
+              <path d="M5 10L382 282Q400 294 418 282L795 10M10 4L383 273Q400 285 417 273L790 4" fill="none" stroke="url(#foil)" stroke-width="2.1"/>
+              <use href="#arabesque" x="7"/><use href="#arabesque" transform="translate(793 0) scale(-1 1)"/>
+            </svg>
+          </div>
+          <div class="underside"></div>
+        </div>
+        <div class="pocket">
+          <div class="address">圣诞来信</div>
+        </div>
+        <div class="botanical"></div>
+        <div class="wax"></div>
+      </div>
+      <button id="unseal" type="button" aria-label="拆开圣诞来信">
+        <span class="rule hint">
+          <svg aria-hidden="true" viewBox="0 0 28 26"><path d="M2 11L14 2L26 11V23H2Z M2 11L14 18L26 11M2 23L11 16M26 23L17 16"/><path d="M14 14.5C12 13 9 11.5 11 9.7Q12.5 8.4 14 10Q16 8.3 17 9.7C19 11.5 16 13 14 14.5Z" fill="currentColor" stroke="none"/></svg>
+          轻触拆信
+        </span>
+      </button>
+      <article tabindex="-1" id="note" aria-hidden="true" aria-labelledby="dear">
+        <div class="rule engraved"><svg aria-hidden="true" viewBox="-24 -24 48 48"><use href="#snowprint"/></svg></div>
+        <h2 id="dear"></h2>
+        <p class="message"></p>
+        <p class="closing"></p>
+        <div class="signed"><span></span><svg viewBox="0 0 35 25" aria-hidden="true"><path d="M9 20C-2 3 6-2 13 12C22-5 34 1 20 14Q16 18 7 22Q20 15 33 17"/></svg></div>
+        <div class="imprint">CHRISTMAS <span>✦</span> 2026</div>
+      </article>
+      <button type="button" id="light" hidden>
+        <svg aria-hidden="true" viewBox="0 0 28 30"><path d="M14 7L7 14H10L4 20H9L3 26Q14 24 25 26L19 20H24L18 14H21Z M14 26V29"/><path d="M14 0L15 3L18 4L15 5L14 8L13 5L10 4L13 3Z" fill="currentColor" stroke="none"/></svg>
+        点亮圣诞树
+      </button>
+      <canvas id="carrier" aria-hidden="true"></canvas>
+    </section>
+    <nav aria-label="播放控制">
+      <button id="reread" aria-label="重读来信" title="重读来信" hidden>
+        <svg viewBox="0 0 24 24"><path d="M2 5H22V19H2Z M2 5L12 13L22 5 M2 19L9 11M22 19L15 11"/></svg>
+      </button>
+      <button id="replay" aria-label="再看一次" title="再看一次" hidden>
+        <svg viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1.4 7.2M4 4v6h6"/></svg>
+      </button>
+      <button id="music" aria-label="开启音乐" title="开启音乐" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/><path class="slash" d="m3 3 18 18"/></svg>
+      </button>
+    </nav>
+    <noscript>圣诞快乐！请开启 JavaScript 拆开这封信。</noscript>
+  </main>
+  <script type="module" src="./winter/main.js"></script>
+</body>
+</html>
